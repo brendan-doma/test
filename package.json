@@ -1,0 +1,15 @@
+{
+  "name": "html-sanitizer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Allowlist-based HTML sanitizer",
+  "type": "module",
+  "main": "src/sanitize.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
